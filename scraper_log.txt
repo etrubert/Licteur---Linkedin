@@ -1,0 +1,639 @@
+/Users/elyottrubert/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+15:27:41 [INFO] ÉTAPE 1/5 : Recherche de posts LinkedIn (hashtags + recherche directe)...
+15:27:41 [INFO] [1/25] site:linkedin.com decathlon #decathlon
+15:27:42 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20decathlon%20%23decathlon 200
+15:27:42 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+decathlon+%23decathlon 200
+15:27:42 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+decathlon+%23decathlon&source=web 200
+15:27:56 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+decathlon+%23decathlon&web=1&searchid=4979191): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:27:57 [INFO] response: https://search.yahoo.com/search;_ylt=GhaObRi-WBoabFcUve5gr9mT;_ylu=hG5kO8XGtwh2JnlP3_cDUdLnyJjI9uGU70Q8fM92U9bx9cQ?p=site%3Alinkedin.com+decathlon+%23decathlon 200
+15:28:12 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+%23decathlon&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:28:12 [INFO]   -> 7 nouveaux posts trouvés
+15:28:13 [INFO] [2/25] site:linkedin.com #DecathlonFrance
+15:28:14 [INFO] response: https://search.yahoo.com/search;_ylt=QHQkcopDDdCsYJGzm2MpeLMT;_ylu=3l4_lKarHsJHKBIeIyRPZuiS3ylEUuufMdJy0KoOut8_8-g?p=site%3Alinkedin.com+%23DecathlonFrance 200
+15:28:14 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20%23DecathlonFrance 200
+15:28:14 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+%23DecathlonFrance&pq=site%3Alinkedin.com+%23DecathlonFrance&cc=en 200
+15:28:28 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+%23DecathlonFrance&web=1&searchid=6451676): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:28:29 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+%23DecathlonFrance 200
+15:28:29 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+%23DecathlonFrance&source=web 200
+15:28:44 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+%23DecathlonFrance&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:28:44 [INFO]   -> 5 nouveaux posts trouvés
+15:28:45 [INFO] [3/25] site:linkedin.com #DecathlonSport
+15:28:45 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+%23DecathlonSport&pq=site%3Alinkedin.com+%23DecathlonSport&cc=en 200
+15:28:46 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20%23DecathlonSport 200
+15:28:46 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+%23DecathlonSport 403
+15:28:46 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+%23DecathlonSport&source=web 200
+15:28:46 [INFO] response: https://search.yahoo.com/search;_ylt=YC4KeJHRQBfcJ5-OIgiyJWG8;_ylu=l_Na5qytc9lcCqa7pcXXtbiPgSqvv8PW1P0hNpITa27BcBE?p=site%3Alinkedin.com+%23DecathlonSport 200
+15:29:02 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+%23DecathlonSport&web=1&searchid=9270406): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:29:17 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+%23DecathlonSport&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:29:17 [INFO]   -> 3 nouveaux posts trouvés
+15:29:18 [INFO] [4/25] site:linkedin.com #DecathlonIndia
+15:29:18 [INFO] response: https://search.yahoo.com/search;_ylt=y1cd9n33WK6eWps9RVxGWN9n;_ylu=Suzhyk1DhTbrXh9IGqpkch-dMTobhYk_5x2XekdFpXE3tu0?p=site%3Alinkedin.com+%23DecathlonIndia 200
+15:29:18 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20%23DecathlonIndia 200
+15:29:18 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+%23DecathlonIndia 200
+15:29:33 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+%23DecathlonIndia&web=1&searchid=5986844): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:29:33 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+%23DecathlonIndia&source=web 200
+15:29:48 [INFO] Error in engine mullvad_brave: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+%23DecathlonIndia&engine=brave&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:30:03 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+%23DecathlonIndia&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:30:03 [INFO]   -> 6 nouveaux posts trouvés
+15:30:04 [INFO] [5/25] site:linkedin.com #DecathlonItalia
+15:30:04 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+%23DecathlonItalia 200
+15:30:04 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20%23DecathlonItalia 200
+15:30:04 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+%23DecathlonItalia&source=web 200
+15:30:19 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+%23DecathlonItalia&web=1&searchid=8006391): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:30:19 [INFO] response: https://search.yahoo.com/search;_ylt=BPuZjQylqZ2kDSA5YF0QA7c1;_ylu=d0GfsA63qZyufDJFdzu3ytuFipKY2fVlbP1_hW0yel9OLUo?p=site%3Alinkedin.com+%23DecathlonItalia 200
+15:30:19 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:30:34 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+%23DecathlonItalia&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:30:34 [INFO]   -> 6 nouveaux posts trouvés
+15:30:35 [INFO] [6/25] site:linkedin.com #DecathlonBelgium
+15:30:36 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:30:36 [INFO] response: https://search.yahoo.com/search;_ylt=En3rT7GqC7pb5Dw3V3MRpR16;_ylu=1-upenJgHOM0RL0OSDXd9Xcvs-WnEVlt5O6k0s5KEwpsGa4?p=site%3Alinkedin.com+%23DecathlonBelgium 200
+15:30:36 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20%23DecathlonBelgium 200
+15:30:50 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+%23DecathlonBelgium&web=1&searchid=8528596): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:30:51 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+%23DecathlonBelgium 200
+15:30:51 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+%23DecathlonBelgium&source=web 200
+15:31:06 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+%23DecathlonBelgium&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:31:06 [INFO]   -> 6 nouveaux posts trouvés
+15:31:07 [INFO] [7/25] site:linkedin.com #DecathlonPolska
+15:31:07 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20%23DecathlonPolska 200
+15:31:07 [INFO] response: https://search.yahoo.com/search;_ylt=B_KgiGtM93GxmB6VQqoDOBw9;_ylu=WnYCkDRPlCYJd8G4sTg2wIMgd-u-HnorSN5iYAFsyaQgeVQ?p=site%3Alinkedin.com+%23DecathlonPolska 200
+15:31:07 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+%23DecathlonPolska&pq=site%3Alinkedin.com+%23DecathlonPolska&cc=en 200
+15:31:07 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:31:08 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+%23DecathlonPolska&source=web 200
+15:31:09 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+%23DecathlonPolska 200
+15:31:24 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+%23DecathlonPolska&web=1&searchid=2582885): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:31:39 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+%23DecathlonPolska&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:31:39 [INFO]   -> 7 nouveaux posts trouvés
+15:31:40 [INFO] [8/25] site:linkedin.com #DecathlonDeutschland
+15:31:40 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+%23DecathlonDeutschland&pq=site%3Alinkedin.com+%23DecathlonDeutschland&cc=en 200
+15:31:40 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20%23DecathlonDeutschland 200
+15:31:40 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+%23DecathlonDeutschland 200
+15:31:55 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+%23DecathlonDeutschland&web=1&searchid=7736722): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:31:55 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:31:56 [INFO] response: https://search.yahoo.com/search;_ylt=47_7q6sBIw5dQ9h6MoM6EFzN;_ylu=BVYVXnbrNPrzAa7GYoTrZ3loB8B0-4iPPCElze8eSEKpWrI?p=site%3Alinkedin.com+%23DecathlonDeutschland 200
+15:31:56 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+%23DecathlonDeutschland&source=web 200
+15:32:12 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+%23DecathlonDeutschland&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:32:12 [INFO]   -> 6 nouveaux posts trouvés
+15:32:13 [INFO] [9/25] site:linkedin.com #DecathlonUK
+15:32:13 [INFO] response: https://search.yahoo.com/search;_ylt=hTk84sRWPZbABDbH_bnowbAC;_ylu=AROkJX4VIchS7uMR15tnlFdl5IpGvP07xtpfh0wzW_DA_Jo?p=site%3Alinkedin.com+%23DecathlonUK 200
+15:32:13 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20%23DecathlonUK 200
+15:32:13 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+%23DecathlonUK 200
+15:32:13 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+%23DecathlonUK&source=web 200
+15:32:28 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+%23DecathlonUK&web=1&searchid=9790845): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:32:28 [INFO]   -> 5 nouveaux posts trouvés
+15:32:29 [INFO] [10/25] site:linkedin.com #DecathlonBrasil
+15:32:29 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:32:29 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20%23DecathlonBrasil 200
+15:32:29 [INFO] response: https://search.yahoo.com/search;_ylt=zlxIfZuLYR3NPJr5-z31Zvj0;_ylu=E29ZoWd3Ij-5LD4E-jB1Ke249CQ_UEmZQSGkfiDrIp-B76E?p=site%3Alinkedin.com+%23DecathlonBrasil 200
+15:32:44 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+%23DecathlonBrasil&web=1&searchid=8651439): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:32:44 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+%23DecathlonBrasil 200
+15:32:45 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+%23DecathlonBrasil&source=web 200
+15:33:00 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+%23DecathlonBrasil&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:33:00 [INFO]   -> 6 nouveaux posts trouvés
+15:33:01 [INFO] [11/25] site:linkedin.com #DecathlonCanada
+15:33:01 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+%23DecathlonCanada&pq=site%3Alinkedin.com+%23DecathlonCanada&cc=en 200
+15:33:01 [INFO] response: https://search.yahoo.com/search;_ylt=NFgK04IW5hUUTskgRcJ4gRyg;_ylu=J4MUdwzho6S_T9dgpnz9m4yK5RV5qpK-6LQrUPXbpRx0kYU?p=site%3Alinkedin.com+%23DecathlonCanada 200
+15:33:01 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20%23DecathlonCanada 200
+15:33:16 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+%23DecathlonCanada&web=1&searchid=9586238): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:33:17 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+%23DecathlonCanada&source=web 200
+15:33:17 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+%23DecathlonCanada 200
+15:33:32 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+%23DecathlonCanada&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:33:32 [INFO]   -> 5 nouveaux posts trouvés
+15:33:33 [INFO] [12/25] site:linkedin.com decathlon avis client
+15:33:33 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+decathlon+avis+client&pq=site%3Alinkedin.com+decathlon+avis+client&cc=en 200
+15:33:33 [INFO] response: https://search.yahoo.com/search;_ylt=YsL2_GvpiRMayK9p7TOkenAg;_ylu=VP256NZNbgVs_V2pMCm7KJw22tUjKy2q1mSL-yQYxjwTWOE?p=site%3Alinkedin.com+decathlon+avis+client 200
+15:33:33 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20decathlon%20avis%20client 200
+15:33:33 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+decathlon+avis+client 200
+15:33:34 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+decathlon+avis+client&source=web 200
+15:33:49 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+decathlon+avis+client&web=1&searchid=3713897): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:34:04 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+avis+client&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:34:04 [INFO]   -> 7 nouveaux posts trouvés
+15:34:05 [INFO] [13/25] site:linkedin.com decathlon review experience
+15:34:05 [INFO] response: https://search.yahoo.com/search;_ylt=VW4ipJ1o2zg8RfbUGwHkyTNn;_ylu=4LzDJc1J5LBPy15FsQTrxmzFdycOTWmkGTPlAwZ1Wu42RDE?p=site%3Alinkedin.com+decathlon+review+experience 200
+15:34:05 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:34:05 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20decathlon%20review%20experience 200
+15:34:05 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+decathlon+review+experience 200
+15:34:21 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+decathlon+review+experience&web=1&searchid=2301543): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:34:21 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+decathlon+review+experience&source=web 200
+15:34:37 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+review+experience&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:34:37 [INFO]   -> 7 nouveaux posts trouvés
+15:34:38 [INFO] [14/25] site:linkedin.com decathlon partenariat collaboration
+15:34:38 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+decathlon+partenariat+collaboration&source=web 429
+15:34:38 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:34:38 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20decathlon%20partenariat%20collaboration 200
+15:34:53 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+decathlon+partenariat+collaboration&web=1&searchid=7901660): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:34:53 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+decathlon+partenariat+collaboration&pq=site%3Alinkedin.com+decathlon+partenariat+collaboration&cc=en 200
+15:34:53 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+decathlon+partenariat+collaboration 403
+15:34:53 [INFO] response: https://search.yahoo.com/search;_ylt=JZa95GHtHR1-2XLUDtNtaRTG;_ylu=roKJApkUBEIs2F8QDU51ErT74Y_NunMbk-kDB22OnAWC66M?p=site%3Alinkedin.com+decathlon+partenariat+collaboration 200
+15:35:08 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+partenariat+collaboration&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:35:08 [INFO]   -> 7 nouveaux posts trouvés
+15:35:09 [INFO] [15/25] site:linkedin.com decathlon partnership
+15:35:10 [INFO] response: https://search.yahoo.com/search;_ylt=3tAnBj9X4tJJQMayX0Co33JP;_ylu=kGQ-bDlFZnQkfQKev91eWmiTd5R1Cnhnmf5jEp_vDvi6DeQ?p=site%3Alinkedin.com+decathlon+partnership 200
+15:35:10 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+decathlon+partnership&source=web 429
+15:35:10 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20decathlon%20partnership 200
+15:35:24 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+decathlon+partnership&web=1&searchid=8991310): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:35:25 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+decathlon+partnership 200
+15:35:39 [INFO] Error in engine mullvad_brave: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+partnership&engine=brave&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:35:54 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+partnership&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:35:54 [INFO]   -> 7 nouveaux posts trouvés
+15:35:55 [INFO] [16/25] site:linkedin.com decathlon innovation sport
+15:35:56 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+decathlon+innovation+sport 403
+15:35:56 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20decathlon%20innovation%20sport 200
+15:35:56 [INFO] response: https://search.yahoo.com/search;_ylt=vmYvGqt8GY1AXtNeFNui3Yw5;_ylu=SKyQjPJ5fEUeLWF53YU3UadprUA-Ks6hFwmYZ9uo1r-pb1A?p=site%3Alinkedin.com+decathlon+innovation+sport 200
+15:36:10 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+decathlon+innovation+sport&web=1&searchid=9850833): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:36:11 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+decathlon+innovation+sport&source=web 429
+15:36:26 [INFO] Error in engine mullvad_brave: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+innovation+sport&engine=brave&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:36:41 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+innovation+sport&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:36:41 [INFO]   -> 3 nouveaux posts trouvés
+15:36:42 [INFO] [17/25] site:linkedin.com decathlon magasin ouverture
+15:36:42 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+decathlon+magasin+ouverture&source=web 429
+15:36:42 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:36:42 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20decathlon%20magasin%20ouverture 200
+15:36:42 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+decathlon+magasin+ouverture 200
+15:36:42 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+decathlon+magasin+ouverture&pq=site%3Alinkedin.com+decathlon+magasin+ouverture&cc=en 200
+15:36:42 [INFO] response: https://search.yahoo.com/search;_ylt=LCAwK9v-CAZSj18aLChEvnqP;_ylu=Y-WhbHwaTXGsP2a9ndS_iAUSbDjmzeJz619UQNrZNDPq6Jo?p=site%3Alinkedin.com+decathlon+magasin+ouverture 200
+15:36:58 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+decathlon+magasin+ouverture&web=1&searchid=4995164): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:37:13 [INFO]   -> 6 nouveaux posts trouvés
+15:37:14 [INFO] [18/25] site:linkedin.com decathlon store opening
+15:37:14 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+decathlon+store+opening&pq=site%3Alinkedin.com+decathlon+store+opening&cc=en 200
+15:37:14 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:37:14 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+decathlon+store+opening&source=web 429
+15:37:14 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20decathlon%20store%20opening 200
+15:37:14 [INFO] response: https://search.yahoo.com/search;_ylt=ff1TDfxPxMuC1VIHTeaS-CNx;_ylu=B_D1PVEL-AlLZKimeZQkgTt24pDAR7gP25ynkGQ4JH6GaFU?p=site%3Alinkedin.com+decathlon+store+opening 200
+15:37:30 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+decathlon+store+opening&web=1&searchid=8091046): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:37:30 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+decathlon+store+opening 403
+15:37:45 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+store+opening&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:38:00 [INFO]   -> 4 nouveaux posts trouvés
+15:38:01 [INFO] [19/25] site:linkedin.com decathlon produit product
+15:38:01 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+decathlon+produit+product&pq=site%3Alinkedin.com+decathlon+produit+product&cc=en 200
+15:38:01 [INFO] response: https://search.yahoo.com/search;_ylt=LMNF1e0GFzx58xyHsLw0gf_p;_ylu=ym7yiqJ5J3o2voc2-FFTNFEP7lW2l6OQKbG8-RZ7Z-mEazk?p=site%3Alinkedin.com+decathlon+produit+product 200
+15:38:01 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20decathlon%20produit%20product 200
+15:38:01 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:38:02 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+decathlon+produit+product 200
+15:38:02 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+decathlon+produit+product&source=web 429
+15:38:17 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+decathlon+produit+product&web=1&searchid=2032117): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:38:32 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+produit+product&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:38:32 [INFO]   -> 2 nouveaux posts trouvés
+15:38:33 [INFO] [20/25] site:linkedin.com decathlon event hackathon startup
+15:38:33 [INFO] response: https://search.yahoo.com/search;_ylt=MJ6lxbqcOffW77dGVZaOM-O9;_ylu=3IMRhFU5sjwCbT2KK3CABBlM5154LrL5gWz53c9xcanyzGw?p=site%3Alinkedin.com+decathlon+event+hackathon+startup 200
+15:38:33 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:38:33 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20decathlon%20event%20hackathon%20startup 200
+15:38:48 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+decathlon+event+hackathon+startup&web=1&searchid=7443233): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:38:48 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+decathlon+event+hackathon+startup&source=web 429
+15:38:49 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+decathlon+event+hackathon+startup 200
+15:39:04 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+event+hackathon+startup&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:39:19 [INFO] Error in engine mullvad_brave: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+event+hackathon+startup&engine=brave&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:39:19 [INFO]   -> 7 nouveaux posts trouvés
+15:39:20 [INFO] [21/25] site:linkedin.com decathlon sustainability digital
+15:39:20 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20decathlon%20sustainability%20digital 200
+15:39:20 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+decathlon+sustainability+digital&source=web 429
+15:39:20 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+decathlon+sustainability+digital 200
+15:39:21 [INFO] response: https://search.yahoo.com/search;_ylt=c_j6wrVq3y7sfl4-pLylOKR1;_ylu=O6gzrJbBlCvGBzbuG4cLS5ls5glRKN0e_zcL0OkJwHd-YT0?p=site%3Alinkedin.com+decathlon+sustainability+digital 200
+15:39:36 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+decathlon+sustainability+digital&web=1&searchid=4850309): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:39:51 [INFO] Error in engine mullvad_brave: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+sustainability+digital&engine=brave&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:40:06 [INFO]   -> 5 nouveaux posts trouvés
+15:40:07 [INFO] [22/25] site:linkedin.com decathlon marketplace
+15:40:07 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+decathlon+marketplace&pq=site%3Alinkedin.com+decathlon+marketplace&cc=en 200
+15:40:07 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20decathlon%20marketplace 200
+15:40:07 [INFO] response: https://search.yahoo.com/search;_ylt=WtaHt7nXC3bIqO85yrYGKTVD;_ylu=mIE2WJXBPjbn77GpQVF6kC9D6G4qLjeBwTtUtwPCuMmMLWg?p=site%3Alinkedin.com+decathlon+marketplace 200
+15:40:22 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+decathlon+marketplace&web=1&searchid=6011177): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:40:22 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+decathlon+marketplace 200
+15:40:23 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+decathlon+marketplace&source=web 429
+15:40:38 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+marketplace&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:40:53 [INFO] Error in engine mullvad_brave: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+decathlon+marketplace&engine=brave&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:40:53 [INFO]   -> 6 nouveaux posts trouvés
+15:40:54 [INFO] [23/25] site:linkedin.com quechua kipsta domyos
+15:40:54 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+quechua+kipsta+domyos&pq=site%3Alinkedin.com+quechua+kipsta+domyos&cc=en 200
+15:40:54 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:40:54 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20quechua%20kipsta%20domyos 200
+15:40:54 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+quechua+kipsta+domyos 200
+15:41:09 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+quechua+kipsta+domyos&web=1&searchid=2408093): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:41:09 [INFO] response: https://search.yahoo.com/search;_ylt=pyba_4FCA5Mp1y_r_-0MtTRP;_ylu=w3XRX368Wwdsw07QPL1xTA6LupZvsJOUC7UFtKh4s53m-o4?p=site%3Alinkedin.com+quechua+kipsta+domyos 200
+15:41:10 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+quechua+kipsta+domyos&source=web 429
+15:41:25 [INFO] Error in engine mullvad_google: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+quechua+kipsta+domyos&engine=google&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:41:40 [INFO] Error in engine mullvad_brave: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+quechua+kipsta+domyos&engine=brave&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:41:40 [INFO]   -> 3 nouveaux posts trouvés
+15:41:41 [INFO] [24/25] site:linkedin.com btwin forclaz kalenji
+15:41:41 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+btwin+forclaz+kalenji 403
+15:41:41 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+btwin+forclaz+kalenji&source=web 429
+15:41:41 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20btwin%20forclaz%20kalenji 200
+15:41:56 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+btwin+forclaz+kalenji&web=1&searchid=3946060): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:41:56 [INFO] response: https://www.bing.com/search?q=site%3Alinkedin.com+btwin+forclaz+kalenji&pq=site%3Alinkedin.com+btwin+forclaz+kalenji&cc=en 200
+15:41:57 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:41:57 [INFO] response: https://search.yahoo.com/search;_ylt=LpfejOIppG1VeX56KzqHFNsS;_ylu=qsHS5XWlz9-6vyOpB4_HRX8A0KWiYKEo4moHRpY-F_NVDPA?p=site%3Alinkedin.com+btwin+forclaz+kalenji 200
+15:42:12 [INFO] Error in engine mullvad_brave: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+btwin+forclaz+kalenji&engine=brave&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:42:12 [WARNING]   Erreur: Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+btwin+forclaz+kalenji&engine=brave&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\n\nCaused by:\n    operation timed out')
+15:42:12 [INFO] [25/25] site:linkedin.com tribord nabaiji rockrider
+15:42:12 [INFO] response: https://search.brave.com/search?q=site%3Alinkedin.com+tribord+nabaiji+rockrider&source=web 429
+15:42:12 [INFO] response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=site%3Alinkedin.com%20tribord%20nabaiji%20rockrider 200
+15:42:12 [INFO] response: https://www.mojeek.com/search?q=site%3Alinkedin.com+tribord+nabaiji+rockrider 403
+15:42:13 [INFO] HTTP Request: POST https://html.duckduckgo.com/html/ "HTTP/2 202 Accepted"
+15:42:14 [INFO] response: https://search.yahoo.com/search;_ylt=aSw8u1Lc3ATTpe0KqrCe8L-A;_ylu=3LZ7apLEvSBCZoDuzuWox3Pagn6ptR4qUM8fhU8Z1Rg-c_I?p=site%3Alinkedin.com+tribord+nabaiji+rockrider 200
+15:42:29 [INFO] Error in engine yandex: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://yandex.com/search/site/?text=site%3Alinkedin.com+tribord+nabaiji+rockrider&web=1&searchid=6879427): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:42:44 [INFO] Error in engine mullvad_brave: TimeoutException("Request timed out: RuntimeError('error sending request for url (https://leta.mullvad.net/search/__data.json?q=site%3Alinkedin.com+tribord+nabaiji+rockrider&engine=brave&x-sveltekit-invalidated=001&country=us&lang=en): operation timed out\\n\\nCaused by:\\n    operation timed out')")
+15:42:44 [INFO]   -> 3 nouveaux posts trouvés
+15:42:45 [INFO] TOTAL URLs uniques trouvées : 129
+15:42:45 [INFO] Total URLs LinkedIn uniques trouvées : 129
+15:42:45 [INFO] ÉTAPE 2/5 : Scraping du contenu des posts...
+15:42:45 [INFO] [1/129] Scraping https://www.linkedin.com/posts/lydia-roberts_decathlon-hackathon-last-week-activity-7430187766531076096-FZbj...
+15:42:46 [INFO]   -> OK : Lydia Roberts
+15:42:48 [INFO] [2/129] Scraping https://www.linkedin.com/posts/nitin26gupta_6-lessons-from-my-decathlon-experience-as-activity-6880699083527331840-a8qZ...
+15:42:49 [INFO]   -> OK : Nitin Gupta
+15:42:51 [INFO] [3/129] Scraping https://www.linkedin.com/posts/decathlon-uk_what-an-amazing-weekend-at-the-decathlon-activity-7240039465702813698-r-Y_...
+15:42:52 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlon-uk_what-an-amazing-weekend-at-the-decathlon-activity-7240039465702813698-r-Y_
+15:42:52 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlon-uk_what-an-amazing-weekend-at-the-decathlon-activity-7240039465702813698-r-Y_
+15:42:54 [INFO] [4/129] Scraping https://fr.linkedin.com/posts/decathlon-logistique_inclusion-impactparlesport-decathlon-activity-7267209252950233088-xvII...
+15:42:55 [INFO]   -> OK : None
+15:42:57 [INFO] [5/129] Scraping https://www.linkedin.com/posts/kamakhya-pr-dwivedi-0a224619b_47years-sportsforall-activity-7088606590630543360-puqk...
+15:42:58 [INFO]   -> OK : Kamakhya Pr. Dwivedi
+15:43:03 [INFO] [6/129] Scraping https://www.linkedin.com/posts/jean-louis-keraudren_decathlon-met-les-avis-clients-au-coeur-activity-6310710849925447680-gfQO...
+15:43:03 [INFO]   -> OK : Jean-Louis Keraudren
+15:43:08 [INFO] [7/129] Scraping https://www.linkedin.com/posts/decathlon-uk_decathlonuk-kipsta-activity-7194001644504633351-r95V...
+15:43:09 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlon-uk_decathlonuk-kipsta-activity-7194001644504633351-r95V
+15:43:09 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlon-uk_decathlonuk-kipsta-activity-7194001644504633351-r95V
+15:43:12 [INFO] [8/129] Scraping https://www.linkedin.com/posts/decathlonbrasil_decathlonbrasil-allhands-fundaçãodecathlon-activity-7255561537350713344-EKEv...
+15:43:13 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlonbrasil_decathlonbrasil-allhands-fundaçãodecathlon-activity-7255561537350713344-EKEv
+15:43:13 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlonbrasil_decathlonbrasil-allhands-fundaçãodecathlon-activity-7255561537350713344-EKEv
+15:43:16 [INFO] [9/129] Scraping https://www.linkedin.com/posts/prachi-tripathi-28767037b_decathlon-marketingstrategy-brandstrategy-activity-7430548702383149060-QjPR...
+15:43:17 [INFO]   -> OK : Prachi Tripathi
+15:43:21 [INFO] [10/129] Scraping https://de.linkedin.com/posts/decathlon-group_decathlondeutschland-activity-7419360242741911553-aGfm...
+15:43:22 [INFO]   -> OK : None
+15:43:26 [INFO] [11/129] Scraping https://www.linkedin.com/posts/virginie-sainte-rose_decathlon-paris2024-partnership-ugcPost-7153665043534856192-39Ie...
+15:43:27 [INFO]   -> OK : Virginie Sainte-Rose
+15:43:31 [INFO] [12/129] Scraping https://de.linkedin.com/posts/decathlon-group_decathlondeutschland-activity-7394299535386161152-dzwN...
+15:43:31 [INFO]   -> OK : Decathlon
+15:43:35 [INFO] [13/129] Scraping https://www.linkedin.com/posts/osman-semerci-227782238_decathlon-hackathon-data-activity-7433841735014912000-SxHv...
+15:43:36 [INFO]   -> OK : Osman SEMERCI
+15:43:40 [INFO] [14/129] Scraping https://www.linkedin.com/feed/update/urn:li:activity:7057424401054523392...
+15:43:41 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/feed/update/urn:li:activity:7057424401054523392
+15:43:41 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/feed/update/urn:li:activity:7057424401054523392
+15:43:44 [INFO] [15/129] Scraping https://fr.linkedin.com/pulse/décathlon-bien-compris-limportance-des-avis-clients-philippe-wansart...
+15:43:45 [INFO]   -> OK : philippe wansart
+15:43:50 [INFO] [16/129] Scraping https://www.linkedin.com/posts/decathlon-marketplace_the-entire-decathlon-marketplace-team-wishes-activity-7412783750306091008-ElUU...
+15:43:50 [INFO]   -> OK : Decathlon Marketplace
+15:43:55 [INFO] [17/129] Scraping https://www.linkedin.com/pulse/decathlon-success-story-digital-transformation-venkatasubramanian-aarjc...
+15:43:56 [INFO]   -> OK : Dr. Vimalnath Venkatasubramanian
+15:44:00 [INFO] [18/129] Scraping https://www.linkedin.com/posts/intelligent-reach_how-to-sell-on-decathlon-marketplace-intelligent-activity-7008740976437387265-2jLN...
+15:44:00 [INFO]   -> OK : Intelligent Reach (now Athos Commerce)
+15:44:05 [INFO] [19/129] Scraping https://www.linkedin.com/posts/jean-francois-mace-17583731_oneblueteam-decathlonitalia-activity-7414947613537398784-SoXd...
+15:44:06 [INFO]   -> OK : Jean-Francois Mace
+15:44:09 [INFO] [20/129] Scraping https://www.linkedin.com/feed/update/urn:li:activity:7155206764152446976...
+15:44:10 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/feed/update/urn:li:activity:7155206764152446976
+15:44:10 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/feed/update/urn:li:activity:7155206764152446976
+15:44:14 [INFO] [21/129] Scraping https://www.linkedin.com/posts/maxime-champeaux_bethechange-decathlonfrance-activity-6776202664381304832-DLqD...
+15:44:14 [INFO]   -> OK : Maxime Champeaux
+15:44:17 [INFO] [22/129] Scraping https://www.linkedin.com/posts/anandsinghrawat_decathlonindia-vision2035-liveyourpassion-activity-7364894417192693760-cabF...
+15:44:17 [INFO]   -> OK : Anand Singh Rawat
+15:44:21 [INFO] [23/129] Scraping https://www.linkedin.com/posts/decathlon-uk_thamesclippers-sportsforall-activity-7191118545362001920-TCQG...
+15:44:21 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlon-uk_thamesclippers-sportsforall-activity-7191118545362001920-TCQG
+15:44:21 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlon-uk_thamesclippers-sportsforall-activity-7191118545362001920-TCQG
+15:44:25 [INFO] [24/129] Scraping https://www.linkedin.com/posts/roman-chaika_rethinkpossible-activity-7346112302993047552-dk7E...
+15:44:25 [INFO]   -> OK : None
+15:44:29 [INFO] [25/129] Scraping https://fr.linkedin.com/posts/decathlon_quand-engagement-rime-avec-collaboration-activity-7389216945377579009-hyea...
+15:44:30 [INFO]   -> OK : Decathlon France
+15:44:32 [INFO] [26/129] Scraping https://fr.linkedin.com/posts/decathlon_une-collaboration-qui-place-les-jeunes-au-activity-7348269350698573824-o24d...
+15:44:33 [INFO]   -> OK : Decathlon France
+15:44:38 [INFO] [27/129] Scraping https://fr.linkedin.com/posts/decathlon_un-nouveau-decathlon-city-ouvre-ses-portes-activity-7366733750635864064-qfcl...
+15:44:39 [INFO]   -> OK : Decathlon France
+15:44:43 [INFO] [28/129] Scraping https://www.linkedin.com/posts/rossellaruggeri_decathlonitalia-teamspirit-workhardplayhard-activity-7412167467713839104-MNrl...
+15:44:44 [INFO]   -> OK : Rossella Ruggeri
+15:44:49 [INFO] [29/129] Scraping https://fr.linkedin.com/posts/decathlon-pro_partenariat-nous-sommes-fiers-dannoncer-activity-7396812540913291264-3MvC...
+15:44:50 [INFO]   -> OK : Decathlon Pro
+15:44:52 [INFO] [30/129] Scraping https://www.linkedin.com/feed/update/urn:li:activity:6859679576151474176...
+15:44:53 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/feed/update/urn:li:activity:6859679576151474176
+15:44:53 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/feed/update/urn:li:activity:6859679576151474176
+15:44:58 [INFO] [31/129] Scraping https://www.linkedin.com/posts/décathlon-canada_decathloncanada-employeeappreciation-decaversary-activity-7056353999498690560-Pf3j...
+15:44:59 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/décathlon-canada_decathloncanada-employeeappreciation-decaversary-activity-7056353999498690560-Pf3j
+15:44:59 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/décathlon-canada_decathloncanada-employeeappreciation-decaversary-activity-7056353999498690560-Pf3j
+15:45:01 [INFO] [32/129] Scraping https://www.linkedin.com/posts/manasi-pathak-sadekar-77770448_decathlon-productmanagement-retailtech-activity-7420732172925370368-Ppy7...
+15:45:02 [INFO]   -> OK : Manasi Pathak Sadekar
+15:45:06 [INFO] [33/129] Scraping https://www.linkedin.com/posts/pires-jean-paul-512597133_decathlon-avis-clients-activity-6639796470444761088-vgzb...
+15:45:06 [INFO]   -> OK : None
+15:45:09 [INFO] [34/129] Scraping https://uk.linkedin.com/posts/decathlon-belgium_decathlonbe-teamdecathlon-bikeoftheyear-activity-7049327199643951104-REKy...
+15:45:10 [WARNING]   Post non public (page de connexion) : https://uk.linkedin.com/posts/decathlon-belgium_decathlonbe-teamdecathlon-bikeoftheyear-activity-7049327199643951104-REKy
+15:45:10 [INFO]   -> URL conservée (non scrapée) : https://uk.linkedin.com/posts/decathlon-belgium_decathlonbe-teamdecathlon-bikeoftheyear-activity-7049327199643951104-REKy
+15:45:15 [INFO] [35/129] Scraping https://www.linkedin.com/posts/decathlondigital_greentechforum-responsibleit-digitalsustainability-activity-7133369354779291648-yrZW...
+15:45:15 [INFO]   -> OK : Decathlon Digital
+15:45:20 [INFO] [36/129] Scraping https://www.linkedin.com/posts/nicolasbonneau_decathlon-digitaltransformation-sporttech-activity-7427252632307695616-mQ3S...
+15:45:21 [INFO]   -> OK : Nicolas BONNEAU
+15:45:23 [INFO] [37/129] Scraping https://www.linkedin.com/posts/co-creation-by-decathlon_openinnovation-cocreation-collaborativedesign-activity-7269654557180276736-2qpQ...
+15:45:25 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/co-creation-by-decathlon_openinnovation-cocreation-collaborativedesign-activity-7269654557180276736-2qpQ
+15:45:25 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/co-creation-by-decathlon_openinnovation-cocreation-collaborativedesign-activity-7269654557180276736-2qpQ
+15:45:29 [INFO] [38/129] Scraping https://www.linkedin.com/posts/decathlondigital_decathlondigital-productlifecyclemanagement-activity-7157636008212152320-gHzo...
+15:45:29 [INFO]   -> OK : Decathlon Digital
+15:45:32 [INFO] [39/129] Scraping https://www.linkedin.com/posts/stephanechotart_decathlon-unveils-global-rebrand-as-it-overhauls-activity-7175875938503569408-3YWO...
+15:45:32 [INFO]   -> OK : Stéphane Chotart
+15:45:37 [INFO] [40/129] Scraping https://www.linkedin.com/posts/jean-francois-mace-17583731_decathlonitalia-partnership-legapro-activity-7345418527580766208-K9H3...
+15:45:37 [INFO]   -> OK : None
+15:45:40 [INFO] [41/129] Scraping https://www.linkedin.com/posts/decathlondigital_sustainabilityinaction-circulareconomy-activity-7259518173132034048-ihCy...
+15:45:41 [INFO]   -> OK : Decathlon Digital
+15:45:44 [INFO] [42/129] Scraping https://www.linkedin.com/posts/decathlon-group_decathlon-2024performance-sports-activity-7312440458075385856-0HAQ...
+15:45:45 [INFO]   -> OK : Decathlon
+15:45:49 [INFO] [43/129] Scraping https://www.linkedin.com/posts/nikhileshsawant_customerexperience-decathlon-systemdesign-activity-7393166334701940736-Ma31...
+15:45:49 [INFO]   -> OK : Nikhilesh Sawant
+15:45:54 [INFO] [44/129] Scraping https://www.linkedin.com/posts/bartosz-żochowski-530201102_loyaltyprogram-2ndlife-decathlonrent-activity-7209660444360253440-iwIV...
+15:45:55 [INFO]   -> OK : Bartosz Żochowski
+15:45:58 [INFO] [45/129] Scraping https://www.linkedin.com/posts/decathlon-marketplace_behind-the-thousands-of-products-available-activity-7397288457125126144-ZsNE...
+15:45:59 [INFO]   -> OK : Decathlon Marketplace
+15:46:03 [INFO] [46/129] Scraping https://www.linkedin.com/posts/decathlon_un-nouveau-decathlon-city-ouvre-ses-portes-activity-7366733750635864064-qfcl...
+15:46:03 [INFO]   -> OK : Decathlon France
+15:46:07 [INFO] [47/129] Scraping https://www.linkedin.com/posts/decathlondigital_paris-office-decathlontechnology-activity-6952275191196499969-O19y...
+15:46:08 [INFO]   -> OK : Decathlon Digital
+15:46:10 [INFO] [48/129] Scraping https://de.linkedin.com/posts/decathlon-group_decathlondeutschland-expansion-retail-activity-7426590807140335616-tENX...
+15:46:12 [INFO]   -> OK : Decathlon
+15:46:17 [INFO] [49/129] Scraping https://fr.linkedin.com/posts/decathlon_quest-ce-qui-compte-plus-quun-avis-client-activity-6623251096506896384-WOPG...
+15:46:17 [INFO]   -> OK : Decathlon France
+15:46:21 [INFO] [50/129] Scraping https://www.linkedin.com/posts/decathlonpolska_decathlonpolska-zdrowie-rower-activity-7242233436512391168-lYS5...
+15:46:22 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlonpolska_decathlonpolska-zdrowie-rower-activity-7242233436512391168-lYS5
+15:46:22 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlonpolska_decathlonpolska-zdrowie-rower-activity-7242233436512391168-lYS5
+15:46:25 [INFO] [51/129] Scraping https://www.linkedin.com/posts/decathlon-group_decathlon-sportsforthemany-poland-activity-6969989476936781825-hV55...
+15:46:25 [INFO]   -> OK : None
+15:46:29 [INFO] [52/129] Scraping https://fr.linkedin.com/posts/maxime-niziolek-913a151aa_déjà-12-jours-douverture-pour-decathlon-activity-7370705038488530944-Gskx...
+15:46:30 [INFO]   -> OK : Maxime Niziolek
+15:46:34 [INFO] [53/129] Scraping https://www.linkedin.com/posts/philippe-daguillon-51348825_decathlon-partnership-paris2024-activity-7203671450459795458-IwBp...
+15:46:35 [INFO]   -> OK : Philippe Daguillon
+15:46:39 [INFO] [54/129] Scraping https://www.linkedin.com/posts/decathlon-belgium_last-week-decathlon-belgium-had-the-pleasure-activity-7235247757299441664-aVDS...
+15:46:39 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlon-belgium_last-week-decathlon-belgium-had-the-pleasure-activity-7235247757299441664-aVDS
+15:46:39 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlon-belgium_last-week-decathlon-belgium-had-the-pleasure-activity-7235247757299441664-aVDS
+15:46:43 [INFO] [55/129] Scraping https://www.linkedin.com/posts/cathy-berneaux-259221152_decathlon-met-les-avis-clients-au-coeur-activity-6385099639372148736-4jnx...
+15:46:43 [INFO]   -> OK : Cathy BERNEAUX
+15:46:46 [INFO] [56/129] Scraping https://www.linkedin.com/posts/jlopezsegovia_oneblueteam-decathlonitalia-activity-7414942605031202816-FEVe...
+15:46:47 [INFO]   -> OK : Javier López Segovia
+15:46:52 [INFO] [57/129] Scraping https://fr.linkedin.com/posts/decathlon_300-partenariats-inclusifs-un-grand-pas-activity-7245057632699301888-cDC0...
+15:46:53 [INFO]   -> OK : Decathlon France
+15:46:56 [INFO] [58/129] Scraping https://www.linkedin.com/posts/noradaimarbaanounrrhh_decathlonuk-inclusion-diversity-activity-7265368791155462144-Ak1D...
+15:46:56 [INFO]   -> OK : Nora Daimar
+15:46:59 [INFO] [59/129] Scraping https://www.linkedin.com/posts/decathlon-group_storeopening-decathlonconfédération-readytoplay-activity-7188815535248224256-wxhg...
+15:47:00 [INFO]   -> OK : None
+15:47:03 [INFO] [60/129] Scraping https://fr.linkedin.com/posts/decathlon_comment-decathlon-traite-ses-avis-clients-activity-6716257772209491968-dj41...
+15:47:03 [INFO]   -> OK : Decathlon France
+15:47:07 [INFO] [61/129] Scraping https://www.linkedin.com/posts/sguth_4therecord-podcast-exploring-digital-product-activity-7255193845582151681-oNcS...
+15:47:08 [INFO]   -> OK : Dr. Susanne Guth-Orlowski
+15:47:11 [INFO] [62/129] Scraping https://fr.linkedin.com/posts/decathlon_un-decathlon-city-sinstalle-au-cœur-de-rennes-activity-7399718647625162752-NcJ5...
+15:47:13 [INFO]   -> OK : Decathlon France
+15:47:15 [INFO] [63/129] Scraping https://www.linkedin.com/pulse/decathlons-growth-strategy-transforming-sporting-goods...
+15:47:16 [INFO]   -> OK : 3 Peaks Ventures
+15:47:18 [INFO] [64/129] Scraping https://www.linkedin.com/posts/linda-dmitrijeva-6574a7293_hackathon-innovation-teamwork-activity-7429852063980900352-2eua...
+15:47:19 [INFO]   -> OK : Linda Dmitrijeva
+15:47:22 [INFO] [65/129] Scraping https://de.linkedin.com/posts/decathlon-group_decathlondeutschland-decathlondeutschland-activity-7353010636823429120-fI-O...
+15:47:23 [INFO]   -> OK : Decathlon
+15:47:27 [INFO] [66/129] Scraping https://www.linkedin.com/posts/decathlon-sports-india_decathlonindia-decathlon-48yearsofdecathlon-activity-7223209089806262272-V_v6...
+15:47:27 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlon-sports-india_decathlonindia-decathlon-48yearsofdecathlon-activity-7223209089806262272-V_v6
+15:47:27 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlon-sports-india_decathlonindia-decathlon-48yearsofdecathlon-activity-7223209089806262272-V_v6
+15:47:32 [INFO] [67/129] Scraping https://www.linkedin.com/feed/update/urn:li:activity:7043694184767078401...
+15:47:33 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/feed/update/urn:li:activity:7043694184767078401
+15:47:33 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/feed/update/urn:li:activity:7043694184767078401
+15:47:37 [INFO] [68/129] Scraping https://www.linkedin.com/posts/decathlon-belgium_as-you-might-have-noticed-the-rebranding-activity-7211676652509016065-SnWv...
+15:47:38 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlon-belgium_as-you-might-have-noticed-the-rebranding-activity-7211676652509016065-SnWv
+15:47:38 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlon-belgium_as-you-might-have-noticed-the-rebranding-activity-7211676652509016065-SnWv
+15:47:41 [INFO] [69/129] Scraping https://www.linkedin.com/posts/decathlonpolska_maturazwfu-decathlon-decathlonpolska-activity-7062060095353856000-bnbu...
+15:47:41 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlonpolska_maturazwfu-decathlon-decathlonpolska-activity-7062060095353856000-bnbu
+15:47:41 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlonpolska_maturazwfu-decathlon-decathlonpolska-activity-7062060095353856000-bnbu
+15:47:44 [INFO] [70/129] Scraping https://www.linkedin.com/posts/decathlonbrasil_decathlonbrasil-novalojadecathlon-decathlonjafet-activity-7332855643805999107-9bjO...
+15:47:45 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlonbrasil_decathlonbrasil-novalojadecathlon-decathlonjafet-activity-7332855643805999107-9bjO
+15:47:45 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlonbrasil_decathlonbrasil-novalojadecathlon-decathlonjafet-activity-7332855643805999107-9bjO
+15:47:49 [INFO] [71/129] Scraping https://www.linkedin.com/posts/decathlondigital_decathlondigital-sustainableit-greenit-activity-7340696243066535938-7HKM...
+15:47:50 [INFO]   -> OK : Decathlon Digital
+15:47:55 [INFO] [72/129] Scraping https://www.linkedin.com/pulse/speed-meets-sports-decathlon-zeptos-game-changing-alfred-dsouza--7fhcc...
+15:47:56 [INFO]   -> OK : Alfred Desouza
+15:47:59 [INFO] [73/129] Scraping https://www.linkedin.com/posts/deepak-jamle-49859116a_marketing-customerexperience-digitaltransformation-activity-7237006555521421312-8juq...
+15:48:00 [INFO]   -> OK : Deepak Jamle 📢
+15:48:04 [INFO] [74/129] Scraping https://www.linkedin.com/posts/asdhont_sport-fun-decathlon-activity-6999022040657592320-UmYD...
+15:48:05 [INFO]   -> OK : None
+15:48:07 [INFO] [75/129] Scraping https://www.linkedin.com/posts/bastien-grandgeorge_fierté-decathlonfuture-decathlonfrance-activity-7173341089800667137-fdhO...
+15:48:08 [INFO]   -> OK : None
+15:48:12 [INFO] [76/129] Scraping https://www.linkedin.com/posts/decathlon-marketplace_become-a-decathlon-marketplace-partner-activity-7407047303837933568-vRbg...
+15:48:12 [INFO]   -> OK : Decathlon Marketplace
+15:48:15 [INFO] [77/129] Scraping https://de.linkedin.com/posts/decathlon-group_decathlondeutschland-decathlon2025-activity-7406661660255621121-s1Pb...
+15:48:16 [INFO]   -> OK : None
+15:48:21 [INFO] [78/129] Scraping https://www.linkedin.com/posts/jamal-zahouani-04b823110_ouverture-magasin-decathlon-activity-6784397097987792896-eKuR...
+15:48:21 [INFO]   -> OK : None
+15:48:26 [INFO] [79/129] Scraping https://www.linkedin.com/posts/decathlon-belgium_inclusion-adaptedsports-parasports-activity-7255605371166240769-GFTt...
+15:48:27 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlon-belgium_inclusion-adaptedsports-parasports-activity-7255605371166240769-GFTt
+15:48:27 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlon-belgium_inclusion-adaptedsports-parasports-activity-7255605371166240769-GFTt
+15:48:29 [INFO] [80/129] Scraping https://www.linkedin.com/posts/rishabh-sharma-a4baa418b_decathlonindia-indiaproduction-industrialisation-activity-7422120453512744960-4nfT...
+15:48:30 [INFO]   -> OK : Rishabh Sharma
+15:48:33 [INFO] [81/129] Scraping https://www.linkedin.com/posts/decathlondigital_hackathon2024-decathlondigital-datadriven-activity-7225082652972716033-adQX...
+15:48:34 [INFO]   -> OK : Decathlon Digital
+15:48:38 [INFO] [82/129] Scraping https://www.linkedin.com/posts/alex-giolo_decathlonitalia-exchange-teamwork-activity-7414969198562480129-F94L...
+15:48:38 [INFO]   -> OK : Alex Giolo
+15:48:41 [INFO] [83/129] Scraping https://www.linkedin.com/posts/decathlon-foundation_sportforall-decathlonpolska-decathlonpoland-activity-7158415355348975616-FjyF...
+15:48:42 [INFO]   -> OK : None
+15:48:44 [INFO] [84/129] Scraping https://www.linkedin.com/posts/decathlon-switzerland_itiwit-tribord-olaian-activity-6958300150700118016-jXwA...
+15:48:45 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlon-switzerland_itiwit-tribord-olaian-activity-6958300150700118016-jXwA
+15:48:45 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlon-switzerland_itiwit-tribord-olaian-activity-6958300150700118016-jXwA
+15:48:47 [INFO] [85/129] Scraping https://www.linkedin.com/posts/sebastien-deketelaere-07a885_from-passion-to-profession-charting-activity-7183749758698565632-TxOS...
+15:48:48 [INFO]   -> OK : Sebastien Deketelaere
+15:48:52 [INFO] [86/129] Scraping https://www.linkedin.com/posts/decathlon-group_decathlonfoundation-changinglivesthroughsport-activity-7340649455806828544-8r8f...
+15:48:52 [INFO]   -> OK : None
+15:48:57 [INFO] [87/129] Scraping https://www.linkedin.com/posts/shree-patra-699a83215_how-decathlon-sports-india-went-from-underdog-activity-7237679431090114560-LUuC...
+15:48:57 [INFO]   -> OK : Shree Patra, CRME
+15:49:02 [INFO] [88/129] Scraping https://www.linkedin.com/posts/decathlondigital_sustainability-decathlondigital-greenit-activity-7255180413764046848-sI6Y...
+15:49:03 [INFO]   -> OK : Decathlon Digital
+15:49:06 [INFO] [89/129] Scraping https://fr.linkedin.com/posts/marion-coupry_il-y-a-un-an-le-12-mars-2024-decathlon-activity-7300043132270706688-YA0T...
+15:49:07 [INFO]   -> OK : Marion Coupry
+15:49:09 [INFO] [90/129] Scraping https://www.linkedin.com/posts/decathlon-sports-india_decathlonproduction-madeinindia-activity-7310879434641666048-nSEU...
+15:49:11 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlon-sports-india_decathlonproduction-madeinindia-activity-7310879434641666048-nSEU
+15:49:11 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlon-sports-india_decathlonproduction-madeinindia-activity-7310879434641666048-nSEU
+15:49:15 [INFO] [91/129] Scraping https://www.linkedin.com/posts/decathlondigital_datathlon-activity-7136308768027373568-rnrR...
+15:49:16 [INFO]   -> OK : Decathlon Digital
+15:49:21 [INFO] [92/129] Scraping https://de.linkedin.com/posts/decathlon-group_decathlondeutschland-eröffnung-nürnberg-activity-7383856499560828929-LSJf...
+15:49:22 [INFO]   -> OK : Decathlon
+15:49:24 [INFO] [93/129] Scraping https://www.linkedin.com/feed/update/urn:li:activity:7099450489724973056...
+15:49:25 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/feed/update/urn:li:activity:7099450489724973056
+15:49:25 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/feed/update/urn:li:activity:7099450489724973056
+15:49:29 [INFO] [94/129] Scraping https://www.linkedin.com/posts/décathlon-canada_decathloncanada-rethinkagency-cannes-activity-7077728948545073152-tFS3...
+15:49:30 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/décathlon-canada_decathloncanada-rethinkagency-cannes-activity-7077728948545073152-tFS3
+15:49:30 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/décathlon-canada_decathloncanada-rethinkagency-cannes-activity-7077728948545073152-tFS3
+15:49:33 [INFO] [95/129] Scraping https://fr.linkedin.com/posts/lsa_decathlon-city-les-premières-images-du-activity-7366326102069321728-psbc...
+15:49:33 [INFO]   -> OK : LSA
+15:49:38 [INFO] [96/129] Scraping https://www.linkedin.com/posts/decathlon-group_decathlon-sustainability-circularity-activity-7322892433296343040-p51r...
+15:49:39 [INFO]   -> OK : Decathlon
+15:49:43 [INFO] [97/129] Scraping https://www.linkedin.com/posts/jeromedubreuil-cto-cdo-cpo_customerexperience-feedback-decathlon-activity-7092398636726149120-saYi...
+15:49:44 [INFO]   -> OK : None
+15:49:48 [INFO] [98/129] Scraping https://www.linkedin.com/posts/decathlon-marketplace_strategic-account-manager-decathlon-marketplace-activity-7399934127015247872-Lo3L...
+15:49:49 [INFO]   -> OK : Decathlon Marketplace
+15:49:53 [INFO] [99/129] Scraping https://www.linkedin.com/posts/pierre-louis-cospain-0923625b_decathlon-paris2024-innovation-activity-6895374065855451136-vNVQ...
+15:49:54 [INFO]   -> OK : Pierre Cospain
+15:49:58 [INFO] [100/129] Scraping https://www.linkedin.com/posts/decathlon-belgium_had-a-fantastic-time-in-chamonix-at-the-decathlon-activity-7180993442548740097-xucS...
+15:49:59 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlon-belgium_had-a-fantastic-time-in-chamonix-at-the-decathlon-activity-7180993442548740097-xucS
+15:49:59 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlon-belgium_had-a-fantastic-time-in-chamonix-at-the-decathlon-activity-7180993442548740097-xucS
+15:50:02 [INFO] [101/129] Scraping https://www.linkedin.com/posts/décathlon-canada_decathloncanada-marketingsummit-teamcollaboration-activity-7076930163573231616-0oOz...
+15:50:03 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/décathlon-canada_decathloncanada-marketingsummit-teamcollaboration-activity-7076930163573231616-0oOz
+15:50:03 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/décathlon-canada_decathloncanada-marketingsummit-teamcollaboration-activity-7076930163573231616-0oOz
+15:50:08 [INFO] [102/129] Scraping https://www.linkedin.com/posts/rossellaruggeri_uefa-decathlonitalia-football-activity-7405639371682697216-eAg_...
+15:50:10 [INFO]   -> OK : Rossella Ruggeri
+15:50:12 [INFO] [103/129] Scraping https://fr.linkedin.com/posts/comité-régional-handisport-pays-de-la-loire_handisport-décathlon-partenariat-activity-7378727469828325376-xqnh...
+15:50:12 [INFO]   -> OK : Comité Régional Handisport Pays de la Loire
+15:50:16 [INFO] [104/129] Scraping https://www.linkedin.com/posts/decathlonpolska_decathlon-decathlon-activity-7165701326176149504-QNlN...
+15:50:18 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlonpolska_decathlon-decathlon-activity-7165701326176149504-QNlN
+15:50:18 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlonpolska_decathlon-decathlon-activity-7165701326176149504-QNlN
+15:50:21 [INFO] [105/129] Scraping https://www.linkedin.com/posts/decathlon-marketplace_internship-offer-finance-intern-decathlon-activity-7426919196527198208-dA_G...
+15:50:22 [INFO]   -> OK : Decathlon Marketplace
+15:50:26 [INFO] [106/129] Scraping https://in.linkedin.com/posts/décathlon-canada_decathlonstory-histoiredecathlon-decathloncanada-activity-7055210063187042304-jVzS...
+15:50:28 [WARNING]   Post non public (page de connexion) : https://in.linkedin.com/posts/décathlon-canada_decathlonstory-histoiredecathlon-decathloncanada-activity-7055210063187042304-jVzS
+15:50:28 [INFO]   -> URL conservée (non scrapée) : https://in.linkedin.com/posts/décathlon-canada_decathlonstory-histoiredecathlon-decathloncanada-activity-7055210063187042304-jVzS
+15:50:32 [INFO] [107/129] Scraping https://www.linkedin.com/posts/fabien-deleu-29a90712a_conquête-merchandising-decathlonfrance-activity-7211752078329667587-KcPO...
+15:50:34 [INFO]   -> OK : Fabien Deleu
+15:50:37 [INFO] [108/129] Scraping https://www.linkedin.com/posts/decathlon-sports-india_meet-our-new-logo-and-the-new-decathlon-blue-activity-7173293643510874112-L8HZ...
+15:50:38 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlon-sports-india_meet-our-new-logo-and-the-new-decathlon-blue-activity-7173293643510874112-L8HZ
+15:50:38 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlon-sports-india_meet-our-new-logo-and-the-new-decathlon-blue-activity-7173293643510874112-L8HZ
+15:50:40 [INFO] [109/129] Scraping https://fr.linkedin.com/posts/inseec-bts_omeseducation-marseille-partenariat-activity-7297570631003389952-y7cT...
+15:50:41 [INFO]   -> OK : INSEEC BTS
+15:50:43 [INFO] [110/129] Scraping https://www.linkedin.com/posts/roastbrief_ogilvy-paris-developed-the-strategic-platform-activity-7207515123974873088--2X2...
+15:50:43 [INFO]   -> OK : Roastbrief
+15:50:47 [INFO] [111/129] Scraping https://www.linkedin.com/posts/mrchrisgilroy_decathlon-decathlonuk-activity-6803987998393298944-mC6R...
+15:50:48 [INFO]   -> OK : Chris Gilroy FCIM
+15:50:51 [INFO] [112/129] Scraping https://fr.linkedin.com/posts/decathlon_decathlon-avis-clients-activity-6638464549282430976-7wnD...
+15:50:52 [INFO]   -> OK : None
+15:50:55 [INFO] [113/129] Scraping https://www.linkedin.com/posts/jlopezsegovia_decathlon-world-partners-alliances-keynote-activity-7130809556707762176-80Nc...
+15:50:56 [INFO]   -> OK : Javier López Segovia
+15:50:59 [INFO] [114/129] Scraping https://www.linkedin.com/posts/sivakumar-karmegam-b8084925_startuptn-decathlonindia-globalstartupsummit2025-activity-7383425345317892097-wn8C...
+15:51:00 [INFO]   -> OK : Sivakumar Karmegam
+15:51:03 [INFO] [115/129] Scraping https://www.linkedin.com/posts/décathlon-canada_decathlon-continues-aggressive-expansion-activity-7069361585030356992-VjgZ...
+15:51:04 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/décathlon-canada_decathlon-continues-aggressive-expansion-activity-7069361585030356992-VjgZ
+15:51:04 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/décathlon-canada_decathlon-continues-aggressive-expansion-activity-7069361585030356992-VjgZ
+15:51:07 [INFO] [116/129] Scraping https://www.linkedin.com/pulse/decathlon-redefining-global-sports-retail-through-affordable-vct2f...
+15:51:08 [INFO]   -> OK : Bizz-O-Tech
+15:51:10 [INFO] [117/129] Scraping https://www.linkedin.com/posts/decathlonpolska_decathlonpolska-decathlonpolska-wyzwanie-activity-6691709623063363584-WkD1...
+15:51:11 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/decathlonpolska_decathlonpolska-decathlonpolska-wyzwanie-activity-6691709623063363584-WkD1
+15:51:11 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/decathlonpolska_decathlonpolska-decathlonpolska-wyzwanie-activity-6691709623063363584-WkD1
+15:51:14 [INFO] [118/129] Scraping https://www.linkedin.com/posts/clémence-aubert-79738838_today-decathlon-opens-a-new-multi-specialist-activity-7366363196267364353-Uy0d...
+15:51:15 [INFO]   -> OK : Clémence Aubert
+15:51:19 [INFO] [119/129] Scraping https://fr.linkedin.com/posts/la-revue-de-presse-du-retail_decathlon-city-les-premières-images-du-activity-7366327891556491264-f9Ih...
+15:51:20 [INFO]   -> OK : La revue de presse du retail
+15:51:24 [INFO] [120/129] Scraping https://www.linkedin.com/posts/rajani-pawar-b02998192_review-from-decathlon-event-activity-7208792455251472384-Vq3p...
+15:51:25 [INFO]   -> OK : None
+15:51:28 [INFO] [121/129] Scraping https://www.linkedin.com/pulse/decathlons-evolutionary-brand-strategy-sport-retail-industry-sahoo...
+15:51:30 [INFO]   -> OK : Aditya Kumar S.
+15:51:34 [INFO] [122/129] Scraping https://www.linkedin.com/pulse/retail-meets-innovation-my-visit-decathlon-sebastian-zacharias-pwy2c...
+15:51:35 [INFO]   -> OK : Sebastian Zacharias
+15:51:37 [INFO] [123/129] Scraping https://www.linkedin.com/posts/maroc-decathlon_decathlon-partenariat-maroc-activity-6904445828186939392-xssR...
+15:51:38 [WARNING]   Post non public (page de connexion) : https://www.linkedin.com/posts/maroc-decathlon_decathlon-partenariat-maroc-activity-6904445828186939392-xssR
+15:51:38 [INFO]   -> URL conservée (non scrapée) : https://www.linkedin.com/posts/maroc-decathlon_decathlon-partenariat-maroc-activity-6904445828186939392-xssR
+15:51:42 [INFO] [124/129] Scraping https://www.linkedin.com/feed/update/urn:li:activity:7151333367207092224...
+15:51:43 [INFO]   -> OK : None
+15:51:46 [INFO] [125/129] Scraping https://www.linkedin.com/posts/labordebrian_hackathon-retail-innovation-activity-7339180924313477120-dVOq...
+15:51:47 [INFO]   -> OK : Brian LABORDE
+15:51:50 [INFO] [126/129] Scraping https://www.linkedin.com/posts/decathlon-group_decathlon-decathlonfoundation-sportsandsolidarity-activity-7314572594622394368-b6Li...
+15:51:51 [INFO]   -> OK : Decathlon
+15:51:54 [INFO] [127/129] Scraping https://www.linkedin.com/pulse/decathlons-barbara-martin-coppola-making-sport-franck-laizet-moufe...
+15:51:55 [INFO]   -> OK : Franck Laizet
+15:51:58 [INFO] [128/129] Scraping https://www.linkedin.com/posts/bastien-grandgeorge_fiertaez-decathlonfuture-decathlonfrance-ugcPost-7173341081118449664-WJ1N...
+15:51:59 [INFO]   -> OK : None
+15:52:03 [INFO] [129/129] Scraping https://www.linkedin.com/pulse/decathlon-2024-olympics-winning-partnership-marketing-kather-garcía-0divf...
+15:52:05 [INFO]   -> OK : Victoria Kather García
+15:52:08 [INFO] Posts scrapés avec succès : 99/129 | Total URLs conservées : 129
+15:52:08 [INFO] ÉTAPE 3/5 : Filtrage des posts Decathlon/employés...
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon marketplace
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon france
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon france
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon france
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon pro
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon digital
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon digital
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon digital
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon marketplace
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon france
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon digital
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon france
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon france
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon france
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon france
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon digital
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon marketplace
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon digital
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon digital
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon digital
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon marketplace
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon marketplace
+15:52:08 [INFO]   EXCLU (auteur Decathlon): decathlon
+15:52:08 [INFO] Filtrage : 70 gardés, 29 exclus (Decathlon)
+15:52:08 [INFO] ÉTAPE 4/5 : Téléchargement des images...
+15:52:08 [INFO]   Image téléchargée : virginie-sainte-rose_5f4cbb6450.jpg
+15:52:12 [INFO]   Image téléchargée : virginie-sainte-rose_40d5ad70ec.jpg
+15:52:15 [INFO]   Image téléchargée : virginie-sainte-rose_6e09ac5c0f.jpg
+15:52:18 [INFO]   Image téléchargée : virginie-sainte-rose_743d4359d6.jpg
+15:52:23 [INFO]   Image téléchargée : virginie-sainte-rose_29a1e701f5.jpg
+15:52:28 [INFO]   Image téléchargée : virginie-sainte-rose_c5a2605134.jpg
+15:52:32 [INFO]   Image téléchargée : virginie-sainte-rose_e8e574a945.jpg
+15:52:35 [INFO]   Image téléchargée : virginie-sainte-rose_f1fe60fc0e.jpg
+15:52:39 [INFO]   Image téléchargée : virginie-sainte-rose_a48ba84fe0.jpg
+15:52:42 [INFO]   Image téléchargée : virginie-sainte-rose_76225c35f7.jpg
+15:52:47 [INFO]   Image téléchargée : virginie-sainte-rose_6c11f690cd.jpg
+15:52:51 [INFO]   Image téléchargée : dr-vimalnath-venkata_ae3c05ff99.jpg
+15:52:55 [INFO]   Image téléchargée : dr-vimalnath-venkata_446acc819f.jpg
+15:52:59 [INFO]   Image téléchargée : dr-vimalnath-venkata_94c8aeda2e.jpg
+15:53:04 [INFO]   Image téléchargée : dr-vimalnath-venkata_8d1591f168.jpg
+15:53:09 [INFO]   Image téléchargée : dr-vimalnath-venkata_9fccfbf15a.jpg
+15:53:12 [INFO]   Image téléchargée : dr-vimalnath-venkata_b96e8c6f2f.jpg
+15:53:15 [INFO]   Image téléchargée : dr-vimalnath-venkata_788214876b.jpg
+15:53:20 [INFO]   Image téléchargée : dr-vimalnath-venkata_83dc9ef6ab.jpg
+15:53:25 [INFO]   Image téléchargée : anand-singh-rawat_6824453798.jpg
+15:53:28 [INFO]   Image téléchargée : anand-singh-rawat_ad0f1f366d.jpg
+15:53:32 [INFO]   Image téléchargée : anand-singh-rawat_fcfa2c5203.jpg
+15:53:36 [INFO]   Image téléchargée : anand-singh-rawat_ada9687fc4.jpg
+15:53:39 [INFO]   Image téléchargée : anand-singh-rawat_70b0e86875.jpg
+15:53:42 [INFO]   Image téléchargée : anand-singh-rawat_363894b514.jpg
+15:53:45 [INFO]   Image téléchargée : bartosz-żochowski_b3f13bb622.jpg
+15:53:48 [INFO]   Image téléchargée : unknown_13c7a9e118.jpg
+15:53:50 [INFO]   Image téléchargée : unknown_9a1c4ff247.jpg
+15:53:53 [INFO]   Image téléchargée : unknown_3c10f76fec.jpg
+15:53:55 [INFO]   Image téléchargée : unknown_3a21700fa5.jpg
+15:53:59 [INFO]   Image téléchargée : unknown_6b79669970.jpg
+15:54:03 [INFO]   Image téléchargée : 3-peaks-ventures_f148aa0638.png
+15:54:08 [INFO]   Image téléchargée : 3-peaks-ventures_1e247ced08.jpg
+15:54:12 [INFO]   Image téléchargée : 3-peaks-ventures_17f6c933a0.jpg
+15:54:18 [INFO]   Image téléchargée : alfred-desouza_5c3bd94424.jpg
+15:54:21 [INFO]   Image téléchargée : alfred-desouza_abce4ef862.jpg
+15:54:26 [INFO]   Image téléchargée : alfred-desouza_4b83ee8ac0.jpg
+15:54:31 [INFO]   Image téléchargée : alfred-desouza_9a9485080d.jpg
+15:54:34 [INFO]   Image téléchargée : alfred-desouza_8085f3bea0.jpg
+15:54:36 [INFO]   Image téléchargée : alfred-desouza_9809c28bb3.jpg
+15:54:41 [INFO]   Image téléchargée : alfred-desouza_7995dc56f2.jpg
+15:54:44 [INFO]   Image téléchargée : alfred-desouza_19235b82c2.jpg
+15:54:49 [INFO]   Image téléchargée : alfred-desouza_94fe79ca85.jpg
+15:54:54 [INFO]   Image téléchargée : alfred-desouza_64c6385b64.jpg
+15:54:59 [INFO]   Image téléchargée : alfred-desouza_ede717b5ae.jpg
+15:55:01 [INFO]   Image téléchargée : alfred-desouza_52f5b4c61a.jpg
+15:55:05 [INFO]   Image téléchargée : alfred-desouza_58ada40054.jpg
+15:55:10 [INFO]   Image téléchargée : comité-régional-hand_8fa12a83b7.jpg
+15:55:12 [INFO]   Image téléchargée : comité-régional-hand_afe715ee04.jpg
+15:55:16 [INFO]   Image téléchargée : comité-régional-hand_3b13f20191.jpg
+15:55:20 [INFO]   Image téléchargée : bizz-o-tech_75d36c0ee0.jpg
+15:55:25 [INFO]   Image téléchargée : aditya-kumar-s_f148aa0638.png
+15:55:31 [INFO]   Image téléchargée : aditya-kumar-s_dd483c2746.jpg
+15:55:37 [INFO]   Image téléchargée : aditya-kumar-s_cf557eb7e2.jpg
+15:55:41 [INFO]   Image téléchargée : aditya-kumar-s_7ac32a1371.jpg
+15:55:46 [INFO]   Image téléchargée : sebastian-zacharias_41d95b879a.jpg
+15:55:52 [INFO]   Image téléchargée : sebastian-zacharias_1b495a8ef3.jpg
+15:55:57 [INFO]   Image téléchargée : franck-laizet_b05aa0f0b3.jpg
+15:56:01 [INFO]   Image téléchargée : franck-laizet_51cbb7abee.jpg
+15:56:06 [INFO]   Image téléchargée : franck-laizet_c1eef2ac83.jpg
+15:56:11 [INFO]   Image téléchargée : franck-laizet_d66224deb9.jpg
+15:56:14 [INFO]   Image téléchargée : franck-laizet_16cd6f047b.jpg
+15:56:18 [INFO]   Image téléchargée : franck-laizet_df6bd1363c.jpg
+15:56:23 [INFO]   Image téléchargée : franck-laizet_a37d889834.jpg
+15:56:28 [INFO]   Image téléchargée : victoria-kather-garc_57bb04dd3f.jpg
+15:56:34 [INFO]   Image téléchargée : victoria-kather-garc_fd7b1a02f1.jpg
+15:56:41 [INFO]   Image téléchargée : victoria-kather-garc_53072b31ae.jpg
+15:56:45 [INFO] ÉTAPE 5/5 : Génération des résumés via Claude AI...
+15:56:45 [WARNING] ANTHROPIC_API_KEY non définie. Les résumés ne seront pas générés.
+15:56:45 [INFO] Export final en JSON...
+15:56:45 [INFO] Résultats exportés dans : resultats_decathlon.json
+============================================================
+  LICTEUR - LinkedIn #Decathlon Scraper
+============================================================
+
+
+============================================================
+  TERMINÉ ! 100 posts exportés
+  Fichier : resultats_decathlon.json
+  Images  : images/
+============================================================
